@@ -73,3 +73,4 @@ I’m interested in backend roles related to:
 ## Contact
 
 LinkedIn: https://www.linkedin.com/in/andrew-galaktionov-14b42a238/
+Telegram: @andrewgalak6578
