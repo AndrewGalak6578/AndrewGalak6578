@@ -1,76 +1,92 @@
-# Andrew Galaktionov
+  # Andrew Galaktionov
 
-Backend Engineer focused on payment systems, transactional backend, integrations, queues and webhooks.
+  PHP/Laravel Backend Engineer focused on payment systems, integrations, queues, webhooks and transactional backend workflows.
 
-I work mainly with PHP/Laravel and build backend systems where reliability matters: payment flows, order lifecycle, wallet integrations, background jobs, retries, timeouts, state transitions and API-based operations.
+  I build backend systems where reliability matters: payment lifecycle, state transitions, idempotency, retries, timeouts, settlement logic, wallet integrations and API-based operations.
 
-## Core stack
+  ## Core stack
 
-- PHP 8+
-- Laravel
-- REST APIs
-- Jobs / Queues
-- Events / Listeners
-- Redis
-- MySQL / PostgreSQL
-- Docker / Docker Compose / Laravel Sail
-- Linux CLI
-- Nginx + PHP-FPM
-- Git / GitFlow
-- Python for bots and service logic
+  - PHP 8+
+  - Laravel
+  - REST APIs
+  - Jobs / Queues
+  - Events / Listeners
+  - Redis
+  - PostgreSQL / MySQL
+  - Docker / Docker Compose / Laravel Sail
+  - Linux CLI
+  - Nginx + PHP-FPM
+  - Git / GitFlow
+  - Python for bots and service logic
 
-## Main focus
+  ## Main focus
 
-- Payment APIs
-- Transactional backend systems
-- API integrations
-- Webhooks
-- Queue-based processing
-- State machines
-- Retry logic
-- Idempotency
-- Settlement flows
-- Internal operations systems
-- High-reliability backend workflows
+  - Payment APIs
+  - Transactional backend systems
+  - API integrations
+  - Webhooks
+  - Queue-based processing
+  - State machines
+  - Retry logic
+  - Idempotency
+  - Settlement flows
+  - Internal operations systems
+  - High-reliability backend workflows
 
-## Featured project
+  ## Featured project
 
-### Settlane — Multi-Asset Invoice & Settlement Gateway
+  ### Settlane — Multi-Asset Invoice & Settlement Gateway
 
-Settlane is a portfolio MVP of a payment and settlement infrastructure system.
+  Settlane is a production-oriented portfolio project for crypto invoice and settlement infrastructure.
 
-It demonstrates backend architecture for transaction-heavy products: merchant APIs, hosted invoices, merchant/admin portals, invoice lifecycle, signed webhooks with retries, wallet allocation, balances, settlement flow and queue-based processing.
+  It demonstrates backend architecture for transaction-heavy products: hosted checkout, merchant/admin portals, invoice lifecycle, signed webhooks with retries, wallet allocation, balances, settlement
+  ledger, forwarding flow, role-based access control and queue-based processing.
 
-Stack:
+  Key backend areas:
 
-- Laravel 12
-- Vue 3
-- PostgreSQL
-- Redis
-- Docker Sail
-- Queue Jobs
-- Webhooks
-- UTXO / EVM / ERC-20 technical paths
-- Local EVM demo with Anvil + MetaMask
+  - Laravel API for merchant/admin operations
+  - Hosted invoice checkout flow
+  - Multi-asset payment logic
+  - BTC / LTC / DASH UTXO payment paths
+  - EVM / ERC-20 technical paths
+  - Invoice state machine
+  - Signed webhooks with retries
+  - Settlement ledger and forwarding records
+  - Merchant balances and fee handling
+  - API keys, roles and permissions
+  - Dashboard metrics and operational views
+  - PHPUnit tests for critical backend flows
 
-Live demo: https://settlane.tech  
-GitHub: https://github.com/AndrewGalak6578
+  Stack:
 
-Settlane is not positioned as a production-ready financial system. It is a portfolio MVP focused on backend architecture, payment lifecycle, integration reliability and operational flows.
+  - Laravel 12
+  - Vue 3
+  - PostgreSQL
+  - Redis
+  - Docker Sail
+  - Queue Jobs
+  - Webhooks
+  - UTXO / EVM / ERC-20 technical paths
+  - Local EVM demo with Anvil + MetaMask
 
-## Experience area
+  Live demo: https://settlane.tech
+  Repository: https://github.com/AndrewGalak6578/crypto-payment-gateway
 
-I’m interested in backend roles related to:
+  The project is built as a near-production backend MVP. It focuses on architecture, payment lifecycle, integration reliability and operational backend flows.
 
-- fintech
-- banking
-- payment infrastructure
-- crypto exchanges
-- iGaming
-- internal operations systems
-- integration-heavy backend products
+  ## Experience area
 
-## Contact
+  I’m interested in backend roles related to:
 
-LinkedIn: https://www.linkedin.com/in/andrew-galaktionov-14b42a238/
-Telegram: @andrewgalak6578
+  - fintech
+  - banking
+  - payment infrastructure
+  - crypto exchanges
+  - iGaming
+  - internal operations systems
+  - integration-heavy backend products
+
+  ## Contact
+
+  LinkedIn: https://www.linkedin.com/in/andrew-galaktionov
+  Telegram: @andrewgalak6578
